@@ -5,7 +5,7 @@ from discord import Client, GroupChannel
 logging.getLogger("discord").setLevel(logging.WARNING)
 
 # !! PUT YOUR MAIN TOKEN HERE !!
-MAIN_TOKEN = "MTQ5NjE1OTU2MjczNzI1ODU3Nw.GSilV5.rpFV0s6cHvU-TbwzOkuJZDpf4qRXav0dZCAfdw"
+MAIN_TOKEN = "MTQ5NjE1OTU2MjczNzI1ODU3Nw.GDPHuv.lhAUOI9bbLksmZwxnnaqkDIEavgdBFDZF_-biQ"
 
 # ========== CONFIG ==========
 DISCORD_API = "https://discord.com/api/v9"
