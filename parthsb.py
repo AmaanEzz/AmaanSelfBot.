@@ -43966,11 +43966,11 @@ ascii_art = """```
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⠁⢸⣿⣿⣿⣿⠀⠀⠀⣶⣄⠈⠛⢿⣿⣿⣦⣭⣉⣉⣉⣁⣤⣶⣿⣿⣿⣿⣿⣿⠿⠃⠀⢾⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⢸⡇
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣧⡀⠙⢿⡿⠿⠁⠀⠀⠻⣿⠻⠦⢤⣀⡉⠙⠛⠛⠛⠛⠛⠛⠛⠛⠋⢉⣁⣤⡤⣴⣾⡀⠸⡟⣿⣿⣿⣿⣿⣿⣿⠟⣡⣦⣷
 ⢿⣿⣿⣿⣿⣿⣿⣿⣿⣧⠱⠀⠈⠀⠀⠀⢠⣴⣄⠀⠀⠀⣺⣿⣿⣿⣿⣶⣶⣶⣶⣶⣶⣿⣿⣽⣿⣿⣷⠸⠿⠃⠀⢀⠀⠙⠋⠁⠈⠻⣄⢺⣿⣿⣿
-Made By Parth
+Made By Amaan
 ```"""
 
 page1 = """```
-[ PARTH CMD LIST ]
+[ Amaan CMD LIST ]
 [ 1 / 5 ] - MULTI-TOKEN & MAIN
 
 [ TOKEN MANAGEMENT ]
@@ -44002,7 +44002,7 @@ nav: .next | .prev
 ```"""
 
 page2 = """```
-[ PARTH CMD LIST ]
+[ Amaan CMD LIST ]
 [ 2 / 5 ] - SPAM & LADDER
 
 [ SPAM ]
@@ -44035,7 +44035,7 @@ nav: .next | .prev
 ```"""
 
 page3 = """```
-[ PARTH CMD LIST ]
+[ Amaan CMD LIST ]
 [ 3 / 5 ] - STATUS, RAID & MULTI
 
 [ STATUS ]
@@ -44059,7 +44059,7 @@ nav: .next | .prev
 ```"""
 
 page4 = """```
-[ PARTH CMD LIST ]
+[ Amaan CMD LIST ]
 [ 4 / 5 ] - STAM, POLL, PIN & GC
 
 [ STAM ]
@@ -44084,7 +44084,7 @@ nav: .next | .prev
 ```"""
 
 page5 = """```
-[ PARTH CMD LIST ]
+[ Amaan CMD LIST ]
 [ 5 / 5 ] - ANIME ACTIONS
 
 [ GIFS ]
